@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AnonNode",
+  "description": "A completely anonymous social media platform where users can share important or sensitive information without revealing their identity. Features auto-generated IDs, unique post numbers, and a dark modern UI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
